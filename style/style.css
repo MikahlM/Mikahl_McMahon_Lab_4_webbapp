@@ -1,0 +1,77 @@
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	font-family: Arial, Helvetica, sans-serif;
+	background: #ffffff;
+	color: #111;
+}
+
+/* layout: align to top so tall content doesn't get cut off */
+body {
+	display: flex;
+	align-items: flex-start; /* keep content at top */
+	justify-content: center;
+	padding-top: 20px; /* small breathing room from the top */
+	min-height: 100vh;
+}
+
+.main {
+	width: 90%;
+	max-width: 700px;
+	padding: 20px;
+	text-align: center;
+}
+
+.practices { margin-top: 16px; }
+.practices a { display: inline-block; margin: 6px 8px; text-decoration: none; color: #0645AD; }
+
+button { padding: 8px 12px; border: 1px solid #888; background: #f0f0f0; cursor: pointer; }
+
+/* simple confetti pieces (kept for script) */
+.confetti{position:fixed;pointer-events:none;z-index:9999;width:10px;height:10px;border-radius:2px}
+/* Lightweight modern site styles */
+:root{
+	--bg: #f7f8fb;
+	--card: #fff;
+	--muted: #6b7280;
+	--accent: #375aeb;
+	--border: #e6e9ef;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:#111}
+
+/* page layout */
+body{display:flex;justify-content:center;padding:24px}
+.card, .main{width:100%;max-width:960px;background:var(--card);border-radius:10px;padding:22px 24px;box-shadow:0 6px 24px rgba(21,30,63,0.06)}
+
+h1{margin:0 0 8px 0;font-size:1.6rem}
+p{color:var(--muted);margin:0 0 12px}
+
+/* navigation links */
+.practices{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.practices a{color:var(--accent);text-decoration:none;padding:8px 12px;border-radius:8px;border:1px solid transparent}
+.practices a:hover{background:linear-gradient(90deg,rgba(55,90,235,0.06),rgba(55,90,235,0.02));border-color:var(--border)}
+
+/* form elements and buttons */
+label{display:inline-block;margin-right:8px}
+input[type="number"], input[type="text"], input[type="password"]{padding:8px 10px;border:1px solid var(--border);border-radius:6px}
+button{padding:8px 12px;border-radius:8px;border:1px solid var(--border);background:var(--accent);color:white;cursor:pointer}
+button[disabled]{opacity:.6;cursor:not-allowed}
+
+/* table styling used by multiplication page */
+table{border-collapse:collapse;width:100%;max-width:100%;margin-top:14px}
+th, td{border:1px solid var(--border);padding:8px;text-align:center}
+th{background:#f2f4f8;font-weight:700}
+
+/* small utilities */
+.muted{color:var(--muted)}
+.card img{max-width:100%;height:auto;border-radius:6px}
+
+/* confetti (kept for script) */
+.confetti{position:fixed;pointer-events:none;z-index:9999;width:10px;height:10px;border-radius:2px}
+
+/* button group utilities */
+.controls, .actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 12px }
+.controls button, .actions button { display: inline-block }

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EECS 348 Lab Three Practice Two</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <style>
+        #paragraph { border-style: solid; border-width: 5px; padding: 12px; }
+        label { display: inline-block; width: 160px; }
+        .controls { margin-top: 12px; }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <h1>EECS 348 Lab Three Practice Two</h1>
+
+        <div id="paragraph">Hello and Welcome to my super cool paragraph. 
+            You can change me :D. 
+        </div>
+
+        <div class="controls">
+            <div><label>Border R(0-255):</label><input type="text" id="border_R" value=""> </div>
+            <div><label>Border G(0-255):</label><input type="text" id="border_G" value=""> </div>
+            <div><label>Border B(0-255):</label><input type="text" id="border_B" value=""> </div>
+            <div><label>Border Width (px):</label><input type="text" id="border_width" value=""> </div>
+            <div><label>Background R(0-255):</label><input type="text" id="bg_R" value=""> </div>
+            <div><label>Background G(0-255):</label><input type="text" id="bg_G" value=""> </div>
+            <div><label>Background B(0-255):</label><input type="text" id="bg_B" value=""> </div>
+            <div style="margin-top:8px;"><button id="changeBtn" onclick="alert_paragraph_color()">Change the color!</button></div>
+        </div>
+    </main>
+
+    <script type="text/javascript" src="../style/functions.js"></script>
+</body>
+</html>
